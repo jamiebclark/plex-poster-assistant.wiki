@@ -15,7 +15,7 @@ The Poster Assistant should be able to detect posters from the following sites:
 You'll need to provide the local URL of your Plex server. This will include the protocol and the ports. Something like `http://192.168.0.1:32400`. You can find this value in the [Remote Access](https://support.plex.tv/articles/200289506-remote-access/) portion of Plex's support material. You can use the Private URL if you're on the same network as Plex, or the Public URL if you're not. Just be sure to include a protocol (`http://` or `https://`).
 
 ## Plex Token
-You'll also need the Plex Token. Plex explains how you can retrieve that [here](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
+You'll also need the Plex Token. Plex provides an article on [how to retrieve your Plex Token](https://support.plex.tv/articles/204059436-finding-an-authentication-token-x-plex-token/)
 
 
 
